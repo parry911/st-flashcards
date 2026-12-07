@@ -45,6 +45,8 @@ rep('if(JSON.stringify(S.st)+placeSig()!==before){', 'if(JSON.stringify(S.st)+pl
 rep('$("#qmodal").classList.contains("on")) return;', '$("#qmodal").classList.contains("on")||$("#nmodal").classList.contains("on")) return;')
 rep('if(e.target.tagName==="SELECT"||e.target.tagName==="INPUT"||e.target.tagName==="SUMMARY") return;', 'if(e.target.tagName==="SELECT"||e.target.tagName==="INPUT"||e.target.tagName==="TEXTAREA"||e.target.tagName==="SUMMARY"||e.target.isContentEditable) return;')
 rep('if(e.key==="Escape"){ hideTip(); if($("#hmodal")', 'if(e.key==="Escape"&&$("#nmodal").classList.contains("on")){ $("#nmodal").classList.remove("on"); return; }\n  if(e.key==="Escape"){ hideTip(); if($("#hmodal")')
+# extra guard, first thing in the handler: keys typed in any text box or the note box never reach the card
+rep('document.addEventListener("keydown",e=>{\n', 'document.addEventListener("keydown",e=>{\n  const ae=document.activeElement, tg=e.target;\n  if((tg&&tg.closest&&tg.closest("#nmodal,textarea,input,select,[contenteditable]"))||(ae&&/^(TEXTAREA|INPUT|SELECT)$/.test(ae.tagName))){ if(e.key==="Escape"&&$("#nmodal").classList.contains("on")) $("#nmodal").classList.remove("on"); return; }\n')
 # ---- CSS: diagrams, notes ----
 rep('</style>\n</head>', '''.mmdo svg{max-width:100%;height:auto}
 pre.mmd{white-space:pre-wrap;font-size:12px;color:var(--ink3)}
@@ -142,7 +144,7 @@ function newNote(i,s,q){ noteSheet(null,{c:curId(),i,s,q,n:""}); }
 function editNote(k){ hideTip(); noteSheet(k,NOTES[k]); }
 function noteSheet(k,o){ $("#nbox").innerHTML=`<h3>${k?"Your note":"Add a note"}</h3><div class="q">${esc(o.q)}</div><textarea id="nTxt" placeholder="Your note on these words">${esc(o.n||"")}</textarea>
    <div class="row" style="justify-content:flex-end;margin-top:10px">${k?'<button class="btn miss" style="flex:0 0 auto" id="nDel">Delete</button>':""}<button class="btn ghost" id="nCancel">Cancel</button><button class="btn got" style="flex:0 0 auto" id="nSave">Save</button></div>`;
-  $("#nmodal").classList.add("on"); setTimeout(()=>$("#nTxt").focus(),50);
+  $("#nmodal").classList.add("on"); const nt=$("#nTxt"); ["keydown","keypress","keyup"].forEach(ev=>nt.addEventListener(ev,e=>{ e.stopPropagation(); if(ev==="keydown"&&e.key==="Escape") $("#nmodal").classList.remove("on"); })); setTimeout(()=>nt.focus(),50);
   $("#nCancel").onclick=()=>$("#nmodal").classList.remove("on");
   $("#nSave").onclick=()=>{ const n=$("#nTxt").value.trim(); if(!n){ $("#nTxt").focus(); return; }
     const id=k||("n"+Date.now().toString(36)+Math.random().toString(36).slice(2,5)); NOTES[id]=Object.assign({},o,{n,t:Date.now(),del:0});

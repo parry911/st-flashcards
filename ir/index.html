@@ -465,7 +465,7 @@ const KEY="irdeck.v1";
 const NKEY="irnotes.v1"; let NOTES={}; try{ NOTES=JSON.parse(localStorage.getItem(NKEY))||{}; }catch(e){ NOTES={}; }
 let NM=false;
 const CIRC={g:"🟢",y:"🟣",w:"🟠"}, UNIT=ENV?"section":"subject";
-const BUILD="updated 7 Dec 2026";
+const BUILD="updated 7 Dec 2026, 9:20 pm";
 const $=s=>document.querySelector(s);
 const SUBJ={}; DECK.subjects.forEach(s=>SUBJ[s.id]=s.name);
 const IMG=DECK.img||{};
@@ -849,6 +849,8 @@ $("#mCancel").onclick=()=>$("#modal").classList.remove("on");
 $("#mOk").onclick=()=>{const keep={subj:S.subj,topic:S.topic,mode:S.mode}; S={v:1,...keep,missed:false,queue:null,pos:0,st:{},back:false,resetAt:Date.now()}; queueSync(); buildQueue(); R=null; $("#modal").classList.remove("on"); render(); toast("Progress reset");};
 let tt; function toast(m){const t=$("#toast"); t.textContent=m; t.classList.add("on"); clearTimeout(tt); tt=setTimeout(()=>t.classList.remove("on"),1600);}
 document.addEventListener("keydown",e=>{
+  const ae=document.activeElement, tg=e.target;
+  if((tg&&tg.closest&&tg.closest("#nmodal,textarea,input,select,[contenteditable]"))||(ae&&/^(TEXTAREA|INPUT|SELECT)$/.test(ae.tagName))){ if(e.key==="Escape"&&$("#nmodal").classList.contains("on")) $("#nmodal").classList.remove("on"); return; }
   if($("#lightbox").classList.contains("on")){ if(e.key==="Escape"||e.key===" "||e.key==="Enter"){e.preventDefault(); $("#lightbox").classList.remove("on");} return; }
   if(e.key==="Escape"&&$("#nmodal").classList.contains("on")){ $("#nmodal").classList.remove("on"); return; }
   if(e.key==="Escape"){ hideTip(); if($("#hmodal").classList.contains("on")){ $("#hmodal").classList.remove("on"); return; } }
@@ -1014,7 +1016,7 @@ function newNote(i,s,q){ noteSheet(null,{c:curId(),i,s,q,n:""}); }
 function editNote(k){ hideTip(); noteSheet(k,NOTES[k]); }
 function noteSheet(k,o){ $("#nbox").innerHTML=`<h3>${k?"Your note":"Add a note"}</h3><div class="q">${esc(o.q)}</div><textarea id="nTxt" placeholder="Your note on these words">${esc(o.n||"")}</textarea>
    <div class="row" style="justify-content:flex-end;margin-top:10px">${k?'<button class="btn miss" style="flex:0 0 auto" id="nDel">Delete</button>':""}<button class="btn ghost" id="nCancel">Cancel</button><button class="btn got" style="flex:0 0 auto" id="nSave">Save</button></div>`;
-  $("#nmodal").classList.add("on"); setTimeout(()=>$("#nTxt").focus(),50);
+  $("#nmodal").classList.add("on"); const nt=$("#nTxt"); ["keydown","keypress","keyup"].forEach(ev=>nt.addEventListener(ev,e=>{ e.stopPropagation(); if(ev==="keydown"&&e.key==="Escape") $("#nmodal").classList.remove("on"); })); setTimeout(()=>nt.focus(),50);
   $("#nCancel").onclick=()=>$("#nmodal").classList.remove("on");
   $("#nSave").onclick=()=>{ const n=$("#nTxt").value.trim(); if(!n){ $("#nTxt").focus(); return; }
     const id=k||("n"+Date.now().toString(36)+Math.random().toString(36).slice(2,5)); NOTES[id]=Object.assign({},o,{n,t:Date.now(),del:0});
