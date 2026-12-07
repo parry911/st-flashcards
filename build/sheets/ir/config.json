@@ -1,0 +1,134 @@
+{
+ "slug": "ir",
+ "title": "International Relations",
+ "paper": "GS2",
+ "notion_id": "42e1111b206d81829543dd6651e0c3e3",
+ "notes_id": "4271111b206d801b93f7e6f9d7966cbe",
+ "pin_title": "Frames · doctrine words · topic map",
+ "pyq_skip": [
+  1511
+ ],
+ "pyq_map": {
+  "72": [
+   "neighbourhood-first"
+  ],
+  "138": [
+   "pakistan"
+  ],
+  "243": [
+   "bangladesh"
+  ],
+  "671": [
+   "sri-lanka"
+  ],
+  "793": [
+   "maldives"
+  ],
+  "910": [
+   "china"
+  ],
+  "1108": [
+   "saarc"
+  ],
+  "1161": [
+   "bimstec",
+   "saarc"
+  ],
+  "1217": [
+   "sco"
+  ],
+  "1703": [
+   "quad"
+  ],
+  "1774": [
+   "aukus"
+  ],
+  "1830": [
+   "nato"
+  ],
+  "1875": [
+   "i2u2"
+  ],
+  "1997": [
+   "asean-eas-and-act-east"
+  ],
+  "2223": [
+   "usa"
+  ],
+  "2437": [
+   "japan"
+  ],
+  "2608": [
+   "southeast-asia-and-diaspora"
+  ],
+  "2755": [
+   "west-asia-and-energy-also-gs3"
+  ],
+  "2955": [
+   "israel"
+  ],
+  "3061": [
+   "iran-and-chabahar"
+  ],
+  "3168": [
+   "central-asia"
+  ],
+  "3283": [
+   "africa"
+  ],
+  "3929": [
+   "indian-ocean-also-gs3"
+  ],
+  "4015": [
+   "waning-globalisation-and-sovereign-nationalism"
+  ],
+  "4086": [
+   "the-west-fosters-india-against-china"
+  ],
+  "4116": [
+   "leader-of-the-oppressed"
+  ],
+  "4147": [
+   "china-s-surplus-as-military-power"
+  ],
+  "4177": [
+   "afghanistan"
+  ],
+  "4203": [
+   "climate-policy-in-global-fora-also-gs3"
+  ],
+  "4233": [
+   "diaspora"
+  ],
+  "4302": [
+   "united-nations"
+  ],
+  "4392": [
+   "unsc"
+  ],
+  "4576": [
+   "un-counter-terrorism"
+  ],
+  "4630": [
+   "ecosoc"
+  ],
+  "4754": [
+   "who"
+  ],
+  "4821": [
+   "unesco"
+  ],
+  "4890": [
+   "imo-also-gs3"
+  ],
+  "5276": [
+   "imf-vs-world-bank"
+  ],
+  "5311": [
+   "ndb-and-aiib"
+  ],
+  "5359": [
+   "wto-also-gs3"
+  ]
+ }
+}

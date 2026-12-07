@@ -850,10 +850,11 @@ $("#mOk").onclick=()=>{const keep={subj:S.subj,topic:S.topic,mode:S.mode}; S={v:
 let tt; function toast(m){const t=$("#toast"); t.textContent=m; t.classList.add("on"); clearTimeout(tt); tt=setTimeout(()=>t.classList.remove("on"),1600);}
 document.addEventListener("keydown",e=>{
   if($("#lightbox").classList.contains("on")){ if(e.key==="Escape"||e.key===" "||e.key==="Enter"){e.preventDefault(); $("#lightbox").classList.remove("on");} return; }
+  if(e.key==="Escape"&&$("#nmodal").classList.contains("on")){ $("#nmodal").classList.remove("on"); return; }
   if(e.key==="Escape"){ hideTip(); if($("#hmodal").classList.contains("on")){ $("#hmodal").classList.remove("on"); return; } }
   if($("#hmodal").classList.contains("on")) return;
-  if($("#modal").classList.contains("on")||$("#pmodal").classList.contains("on")||$("#smodal").classList.contains("on")||$("#qmodal").classList.contains("on")) return;
-  if(e.target.tagName==="SELECT"||e.target.tagName==="INPUT"||e.target.tagName==="SUMMARY") return;
+  if($("#modal").classList.contains("on")||$("#pmodal").classList.contains("on")||$("#smodal").classList.contains("on")||$("#qmodal").classList.contains("on")||$("#nmodal").classList.contains("on")) return;
+  if(e.target.tagName==="SELECT"||e.target.tagName==="INPUT"||e.target.tagName==="TEXTAREA"||e.target.tagName==="SUMMARY"||e.target.isContentEditable) return;
   if(!S.queue.length||S.pos>=S.queue.length) return;
   if(e.key===" "||e.key==="Enter"){e.preventDefault(); if(!S.back) flip(); else if(!nextStep()) unflip(); }
   else if(S.back&&(e.key==="1"||e.key==="m")) grade("m");
