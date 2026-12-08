@@ -1,12 +1,12 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42e1111b206d81829543dd6651e0c3e3 as of 2026-12-07T10:19:46.464Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42e1111b206d81829543dd6651e0c3e3 as of 2026-12-08T07:36:46.449Z:
 <page url="https://app.notion.com/p/42e1111b206d81829543dd6651e0c3e3" icon="📌">
 <page-discussions discussion-count="2" url="pageDiscussions://42e1111b-206d-8182-9543-dd6651e0c3e3">
 <example-discussions>
 <discussion id="discussion://42e1111b-206d-8182-9543-dd6651e0c3e3/42e1111b-206d-8184-9d05-c2778e0e1e85/42f1111b-206d-80bb-ac91-001c78f7fb08" comment-count="1" resolved="false" type="comment" context="inline" text-context="reformed multilateralism">
 <comment id="42f1111b-206d-802b-9e9c-001df5a2a95d" url="https://app.notion.com/p/42e1111b206d81829543dd6651e0c3e3?d=42f1111b206d80bbac91001c78f7fb08&amp;pvs=42#42e1111b206d81849d05c2778e0e1e85" user-url="user://13f152ad-aefa-415f-ad5d-9899e0142988" datetime="2026-12-07T09:53:56.052Z"><b>Reformed multilateralism</b> means updating post-1945 global governance institutions—such as the UN, UNSC, IMF, World Bank, and WTO—so their decision-making structures reflect 21st-century geopolitical, economic, and demographic realities rather than the 1945 post-WWII balance of power.</comment>
 </discussion>
-<discussion id="discussion://42e1111b-206d-8182-9543-dd6651e0c3e3/42e1111b-206d-81b9-b512-e9f0b48c405c/42f1111b-206d-8024-847e-001c018aa950" comment-count="1" resolved="false" type="comment" context="inline" text-context="UTF harbour "Ekatha"">
-<comment id="42f1111b-206d-80ed-a9b9-001d6c05b850" url="https://app.notion.com/p/42e1111b206d81829543dd6651e0c3e3?d=42f1111b206d8024847e001c018aa950&amp;pvs=42#42e1111b206d81b9b512e9f0b48c405c" user-url="user://13f152ad-aefa-415f-ad5d-9899e0142988" datetime="2026-12-07T10:35:32.074Z"><b>Ekatha Harbour</b> is a dedicated Coast Guard dockyard, berthing harbour, and ship-repair facility developed by India for the <b>Maldives National Defence Force (MNDF)</b> Coast Guard at <b>Sifavaru in Uthuru Thila Falhu (UTF) atoll</b>, located just northwest of Malé</comment>
+<discussion id="discussion://42e1111b-206d-8182-9543-dd6651e0c3e3/42e1111b-206d-8175-a2ab-d6e3d66cd418/42f1111b-206d-8024-847e-001c018aa950" comment-count="1" resolved="false" type="comment" context="inline" text-context="UTF harbour "Ekatha"">
+<comment id="42f1111b-206d-80ed-a9b9-001d6c05b850" url="https://app.notion.com/p/42e1111b206d81829543dd6651e0c3e3?d=42f1111b206d8024847e001c018aa950&amp;pvs=42#42e1111b206d8175a2abd6e3d66cd418" user-url="user://13f152ad-aefa-415f-ad5d-9899e0142988" datetime="2026-12-07T10:35:32.074Z"><b>Ekatha Harbour</b> is a dedicated Coast Guard dockyard, berthing harbour, and ship-repair facility developed by India for the <b>Maldives National Defence Force (MNDF)</b> Coast Guard at <b>Sifavaru in Uthuru Thila Falhu (UTF) atoll</b>, located just northwest of Malé</comment>
 </discussion>
 </example-discussions>
 
@@ -45,15 +45,17 @@ Tier 1: Maldives · Sri Lanka · China · Pakistan (current: Sindoor, IWT) · Ne
 - Overview: first responder and lifeline (SBI T-bill rollover) · about 60,000 Indians
 - Significance
   - Geo: astride the <b>8° and 1½° channels</b> · <b>≈50%</b> of India's trade and <b>80%</b> of its energy imports pass nearby
-  - IS: <b>Operation Cactus 1988</b> · <b>70%</b> of MNDF training · coastal radars, <span discussion-urls="discussion://42e1111b-206d-8182-9543-dd6651e0c3e3/42e1111b-206d-81b9-b512-e9f0b48c405c/42f1111b-206d-8024-847e-001c018aa950">UTF harbour "Ekatha"</span> · Colombo Security Conclave
-  - Eco: <b>\$400 mn + ₹3,000 cr swap (Oct 2024)</b> · <b>₹4,850 cr</b> credit line (<b>July 2025</b>) · Greater Malé link (<b>6.74 km</b>)
   - Soc: tsunami <b>2004</b> · <b>Operation Neer 2014</b> · IGMH
+  - IR: SAARC, SASEC, IORA partner
+  - Eco: <b>\$400 mn + ₹3,000 cr swap (Oct 2024)</b> · <b>₹4,850 cr</b> credit line (<b>July 2025</b>) · Greater Malé link (<b>6.74 km</b>)
+  - IS: <b>Operation Cactus 1988</b> · <b>70%</b> of MNDF training · coastal radars, <span discussion-urls="discussion://42e1111b-206d-8182-9543-dd6651e0c3e3/42e1111b-206d-8175-a2ab-d6e3d66cd418/42f1111b-206d-8024-847e-001c018aa950">UTF harbour "Ekatha"</span> · Colombo Security Conclave
 - Issues
-  - IR: China (Feydhoo Finolhu lease, Sinamalé Bridge) · Pakistan MoUs (<b>Oct 2026</b>), Türkiye drones
-  - IS: <b>200+</b> youth in ISIS · hydrography pact lapsed (<b>2024</b>)
   - Polity: Nasheed ousted <b>2012</b>, GMR contract cancelled · <b>"India Out" (Muizzu 2023)</b> · referendum rejected (<b>Apr 2026</b>)
+  - IR: China (Feydhoo Finolhu lease, Sinamalé Bridge) · Pakistan MoUs (<b>Oct 2026</b>), Türkiye drones
   - Eco: debt <b>≈130%</b> of GDP
-- Fixes (same labels): IR: <b>MAHASAGAR</b>, respect "Maldives First" · IS: training, CSC · Polity: non-interference, work with any government · Eco: FTA talks (<b>2026</b>), rupee credit, swaps
+  - Env: low atolls, sea-level rise
+  - IS: <b>200+</b> youth in ISIS · hydrography pact lapsed (<b>2024</b>)
+- Fixes (same labels): Polity: non-interference, work with any government · IR: <b>MAHASAGAR</b>, respect "Maldives First" · Eco: FTA talks (<b>2026</b>), rupee credit, swaps · Env: climate finance, CDRI · IS: training, CSC
 
 ```mermaid
 flowchart LR
@@ -68,15 +70,18 @@ flowchart LR
 
 - Overview: first responder in the <b>2022</b> crisis · Dissanayake's first state visit to India (<b>Dec 2024</b>)
 - Significance
+  - Geo: beside the main east–west sea lanes
+  - Soc: Buddhist ties (relics exhibition) · Tamil links
+  - IR: IORA founder; India chairs it <b>2025–27</b>
   - Eco: crisis aid <b>≈\$4 bn (2022)</b>: <b>\$500 mn</b> fuel, <b>\$1 bn</b> food credit, RBI swap, ACU deferral · India 1st among donors · first creditor to back the IMF deal · Ditwah <b>\$450 mn (2025)</b> · trade <b>\$7.18 bn</b> · <b>≈45%</b> of Colombo transshipment
   - IS: Colombo Security Conclave · first defence MoU (<b>Apr 2025</b>) · Mitra Shakti, SLINEX · Trincomalee energy hub
-  - Soc: Buddhist ties (relics exhibition) · Tamil links
 - Issues
-  - IR: China: <b>Hambantota 99-year lease (2017)</b> · research ships · Lankan fears of dependence on India
-  - Polity: <b>13th Amendment</b> (1987 accord) unimplemented · Tamil Nadu shapes policy: UNHRC votes <b>2012–13</b>, CHOGM <b>2013</b> skipped · TN Assembly: retake Katchatheevu (<b>Apr 2025</b>) · <b>≈89,000</b> Lankan refugees in India · Sri Lanka's side: Sinhala nationalism, "Big Brother" fear slow devolution
   - Geo: <b>Katchatheevu 1974</b> · Wadge Bank <b>1976</b> · fishermen arrested, bottom trawling
+  - Polity: <b>13th Amendment</b> (1987 accord) unimplemented · Tamil Nadu shapes policy: UNHRC votes <b>2012–13</b>, CHOGM <b>2013</b> skipped · TN Assembly: retake Katchatheevu (<b>Apr 2025</b>) · <b>≈89,000</b> Lankan refugees in India · Sri Lanka's side: Sinhala nationalism, "Big Brother" fear slow devolution
+  - IR: China: <b>Hambantota 99-year lease (2017)</b> · Lankan fears of dependence on India
   - Eco: ETCA stuck
-- Fixes (same labels): IR: 5S, work with any government, IORA, CSC · Polity: devolution in a united Sri Lanka · Geo: Joint Working Group, deep-sea fishing · Eco: finish the FTA update, land and grid links
+  - IS: Chinese research ships; Lankan rules still pending (<b>2026</b>)
+- Fixes (same labels): Geo: Joint Working Group, deep-sea fishing · Polity: devolution in a united Sri Lanka · IR: 5S, work with any government, IORA, CSC · Eco: finish the FTA update, land and grid links · IS: Colombo Security Conclave
 </toggle>
 
 <toggle heading="h3">
@@ -86,16 +91,18 @@ flowchart LR
 
 - Overview: top partner <b>\$151.1 bn (FY26)</b> · Xi in New Delhi (<b>BRICS, Sept 2026</b>), first visit in 7 years
 - Cooperation
-  - Eco: APIs, electronics inputs · Press Note 3 eased (<b>Mar 2026</b>)
-  - IR: BRICS, SCO, AIIB, NDB · Kazan deal (<b>Oct 2024</b>): Depsang, Demchok patrols
+  - Hist: first non-socialist state to recognise the PRC (<b>1950</b>) · Panchsheel
   - Soc: Kailash yatra resumed (<b>2025</b>) · direct flights (<b>Oct 2025</b>)
+  - IR: BRICS, SCO, AIIB, NDB · Kazan deal (<b>Oct 2024</b>): Depsang, Demchok patrols
+  - Eco: APIs, electronics inputs · Press Note 3 eased (<b>Mar 2026</b>)
+  - IS: terror cooperation via SCO RATS
 - Issues
   - Geo: LAC <b>3,488 km</b>, 3 sectors · <b>1962</b> Aksai Chin · <b>Doklam 2017</b> · <b>Galwan 2020</b> · PLA near <b>Taksing (July 2026)</b>
-  - Eco: deficit <b>≈\$112 bn</b> · rare-earth curbs (<b>Apr 2025</b>), China <b>≈69%</b> of mining
-  - IS: CPEC via PoK · String of Pearls
-  - Env: <b>Medog 60 GW</b> on the Brahmaputra · data MoU lapsed <b>2023</b>
   - IR: South China Sea: China vs Philippines, Vietnam, Malaysia, Brunei, Taiwan · artificial islands · <b>\$3 trn</b> trade a year · <b>2016 UNCLOS ruling</b> rejected · <b>≈55%</b> of India's Indo-Pacific trade · BRI debt in neighbours (Hambantota, Gwadar)
-- Fixes (same labels): Geo: SR talks, WMCC, Corps Commanders, border roads · Eco: China+1, PLI · IS: Quad, navy · Env: a water-sharing treaty · IR: freedom of navigation, India–Philippines sail (<b>Aug 2025</b>), CBMs, maritime cooperation, multilateral talks
+  - Eco: deficit <b>≈\$112 bn</b> · rare-earth curbs (<b>Apr 2025</b>), China <b>≈69%</b> of mining
+  - Env: <b>Medog 60 GW</b> on the Brahmaputra · data MoU lapsed <b>2023</b>
+  - IS: CPEC via PoK · String of Pearls
+- Fixes (same labels): Geo: SR talks, WMCC, Corps Commanders, border roads · IR: freedom of navigation, India–Philippines sail (<b>Aug 2025</b>), CBMs, maritime cooperation, multilateral talks · Eco: China+1, PLI · Env: a water-sharing treaty · IS: Quad, navy
 </toggle>
 
 <toggle heading="h3">
@@ -106,15 +113,15 @@ flowchart LR
 - Overview: dialogue suspended · Sindoor "paused", not ended · back channels
 - Hist: <b>1947–48 · 1965 · 1971 · Kargil 1999</b> · <b>Simla 1972</b> · <b>Lahore 1999</b>
 - Issues
-  - IS: <b>26/11 (2008)</b> · <b>Uri 2016</b> → surgical strikes · <b>Pulwama–Balakot 2019</b> · <b>Pahalgam 22 Apr 2025</b> → <b>Operation Sindoor 7–10 May 2025</b>, 9 sites
   - Geo: Kashmir · Sir Creek (<b>96 km</b>) · Siachen (<b>Operation Meghdoot 1984</b>) · CPEC through PoK
-  - Env: <b>IWT 1960</b> (World Bank) <b>in abeyance 23 Apr 2025</b> · Court of Arbitration (<b>31 Aug 2026</b>) rejected by India
-  - Eco: MFN withdrawn <b>2019</b> · trade <b>\$3 bn (2018)</b> → all trade stopped <b>2025</b>
   - IR: Saudi–Pakistan defence pact (<b>Sept 2025</b>)
+  - Eco: MFN withdrawn <b>2019</b> · trade <b>\$3 bn (2018)</b> → all trade stopped <b>2025</b>
+  - Env: <b>IWT 1960</b> (World Bank) <b>in abeyance 23 Apr 2025</b> · Court of Arbitration (<b>31 Aug 2026</b>) rejected by India
+  - IS: <b>26/11 (2008)</b> · <b>Uri 2016</b> → surgical strikes · <b>Pulwama–Balakot 2019</b> · <b>Pahalgam 22 Apr 2025</b> → <b>Operation Sindoor 7–10 May 2025</b>, 9 sites
 - Soft power: common ground: language, food, music · largest trade partners (<b>1948–49</b>) · Kartarpur · cricket diplomacy <b>2004–05</b> · Bollywood
   - Limits now: corridor shut (<b>May 2025</b>) · only multilateral matches · <b>2025 Asia Cup</b> "no handshake" row
   - Verdict: keeps dialogue alive; complements diplomacy, can't replace it
-- Fixes (same labels): IS: zero tolerance for terror · Geo: talks only without terror · Env: full use of eastern rivers, run-of-river on western · IR: back channels, CBMs · Eco: economic engagement
+- Fixes (same labels): Geo: talks only without terror · IR: back channels, CBMs · Eco: economic engagement · Env: full use of eastern rivers, run-of-river on western · IS: zero tolerance for terror
 
 ```mermaid
 flowchart LR
@@ -132,10 +139,10 @@ flowchart LR
 - Gujral doctrine (<b>1996</b>): no reciprocity · no territory used against others · non-interference · sovereignty · bilateral talks → <b>Ganga treaty 1996</b> · relevance: China's rival offers make generosity strategic · limits: terror, read as weakness
 - Project Mausam (<b>2014</b>): Culture Ministry, IGNCA · <b>39</b> Indian Ocean countries · UNESCO bid · soft-power answer to China's Maritime Silk Road · strategic: backs MAHASAGAR, IORA, Sagarmala (India as the hub) · little money
 - Issues
-  - IR: China's BRI and debt (Hambantota) · SAARC: no summit since <b>2014</b>
   - Polity: neighbours' domestic politics (Tamil, Teesta, India Out)
   - Gov: slow delivery of projects
-- Fixes (same labels): IR: BIMSTEC, BBIN, MAHASAGAR · Polity: non-reciprocity, work with any government · Gov: MEA development cell, MEA–MHA–states coordination (External Affairs Committee)
+  - IR: China's BRI and debt (Hambantota) · SAARC: no summit since <b>2014</b>
+- Fixes (same labels): Polity: non-reciprocity, work with any government · Gov: MEA development cell, MEA–MHA–states coordination (External Affairs Committee) · IR: BIMSTEC, BBIN, MAHASAGAR
 </toggle>
 
 <b>Tier 2</b> (asked once, or a big current topic)
@@ -148,15 +155,17 @@ flowchart LR
 - Overview: top South Asian partner <b>\$12.36 bn (FY26)</b> · BNP's <b>Tarique Rahman</b> PM (<b>Feb 2026</b>)
 - Significance
   - Geo: guards the <b>Siliguri Corridor</b> · border <b>4,096.7 km</b>, India's longest
-  - Eco: credit lines <b>≈\$8 bn</b> · <b>Akhaura–Agartala rail 2023</b> · Chattogram and Mongla ports
   - Gov: <b>Land Boundary Agreement 2015</b> · Vaccine Maitri
+  - IR: Act East bridge to Southeast Asia
+  - Eco: credit lines <b>≈\$8 bn</b> · <b>Akhaura–Agartala rail 2023</b> · Chattogram and Mongla ports
+  - IS: Bay of Bengal sea-lane security
 - Issues
   - Polity: Hasina ousted <b>5 Aug 2024</b>, extradition stuck · Shahbag <b>2013</b>: youth vs Jamaat over 1971 war crimes → split back (Jamaat main opposition) · Hefazat wanted "secular" dropped, sharia
-  - IS: <b>864 km</b> unfenced · migration, NRC–CAA · extremism spillover into Assam (Ansarullah Bangla Team arrests)
-  - Env: <b>Ganga treaty 1996</b>, expires <b>Dec 2026</b> · Teesta draft <b>2011</b> (42.5 / 37.5) unsigned
   - IR: China (Mongla, Pekua, Teesta project) · attacks on minorities
   - Eco: trade imbalance · India's land-port curbs (<b>May 2025</b>)
-- Fixes (same labels): Polity: work with any government · IS: tech fencing, border grid · Env: renew the Ganga treaty, settle Teesta · IR: BIMSTEC · Eco: CEPA with strict rules of origin
+  - Env: <b>Ganga treaty 1996</b>, expires <b>Dec 2026</b> · Teesta draft <b>2011</b> (42.5 / 37.5) unsigned
+  - IS: <b>864 km</b> unfenced · migration, NRC–CAA · extremism spillover into Assam (Ansarullah Bangla Team arrests)
+- Fixes (same labels): Polity: work with any government · IR: BIMSTEC · Eco: CEPA with strict rules of origin · Env: renew the Ganga treaty, settle Teesta · IS: tech fencing, border grid
 </toggle>
 
 <toggle heading="h3">
@@ -167,13 +176,18 @@ flowchart LR
 - Overview: embassy reopened (<b>21 Oct 2025</b>) after Muttaqi's visit · no formal recognition of the Taliban (<b>2021</b>)
 - Significance
   - Geo: crossroads of three Asias · route to Central Asia via Chabahar
+  - Soc: school feeding, wheat, free care for <b>30,000</b> Afghans
+  - Gov: ITEC; <b>3,000</b> scholarships, 1,000 for women (2023 on)
+  - IR: counter to China's BRI · Neighbourhood First
   - Eco: <b>\$3 bn</b>, <b>≈500 projects</b>: Salma Dam, Zaranj–Delaram, Parliament · <b>50,000 t wheat</b> · air freight corridors
 - ISAF (<b>2001–14</b>, NATO-led, UN-mandated): exit → terror (LeT, JeM), Kashmir spillover · Golden Crescent drugs · Pakistan proxy · "New Great Game" · Chabahar, TAPI stalled
 - Issues
-  - IS: ISKP, al-Qaeda · Pakistan–Afghanistan war (<b>Oct 2025</b> on: TTP, <b>Durand Line 1893</b>)
-  - Soc: girls' schooling banned
   - Geo: CPEC extension
-- Fixes (same labels): IS: realist engagement, Moscow Format · Soc: humanitarian aid · Geo: Chabahar, air corridor
+  - Soc: girls' schooling banned
+  - Gov: no stable government
+  - IR: Pakistan's lens, New Great Game
+  - IS: ISKP, al-Qaeda · Pakistan–Afghanistan war (<b>Oct 2025</b> on: TTP, <b>Durand Line 1893</b>)
+- Fixes (same labels): Geo: Chabahar, air corridor · Soc: humanitarian aid · Gov: capacity building, scholarships · IR: engage the Taliban, work regionally · IS: realist engagement, Moscow Format
 </toggle>
 
 <toggle heading="h3">
@@ -185,14 +199,16 @@ flowchart LR
 - Significance
   - Hist: <b>1950 treaty</b> · Gorkhas
   - Geo: open border <b>1,751 km</b>
+  - Soc: <b>2015</b> quake aid
   - Eco: hydropower: <b>Lower Arun 669 MW</b> · <b>₹15,000 cr</b> energy (<b>Nov 2026</b>)
-  - Soc: <b>2015</b> quake aid · IS: Surya Kiran
+  - IS: Surya Kiran, Gorkha connect
 - Issues
-  - IR: <b>2015 blockade</b> → trust deficit · "Big Brother" image · China (BRI <b>2017</b>, Pokhara airport)
   - Geo: Kalapani, Lipulekh, Limpiyadhura (<b>Sugauli 1816</b>) · Lipulekh trade with China (<b>Aug 2025</b>)
-  - IS: open border misused
+  - Polity: Oli's statements, border shootings
   - Gov: joint projects delayed → trust deficit
-- Fixes (same labels): IR: revise the 1950 treaty (review agreed <b>Nov 2026</b>) · Geo: joint boundary talks · IS: close border loopholes · Gov: projects on time · Eco: waterway transit
+  - IR: <b>2015 blockade</b> → trust deficit · "Big Brother" image · China (BRI <b>2017</b>, Pokhara airport)
+  - IS: open border misused
+- Fixes (same labels): Geo: joint boundary talks · Polity: engage all parties · Gov: projects on time · IR: revise the 1950 treaty (review agreed <b>Nov 2026</b>) · Eco: waterway transit · IS: close border loopholes
 </toggle>
 
 <b>Tier 3 · if time</b> (no PYQ)
@@ -216,9 +232,9 @@ flowchart LR
 - Geo: border <b>1,643 km</b> · Bay of Bengal · gateway for Act East
 - Eco: Kaladan · IMT Highway · Sittwe port vs China's Kyaukphyu · aid <b>≈\$1.5 bn</b> · trade <b>≈\$2 bn</b>
 - Issues
+  - Soc: Rohingya <b>2017</b>
   - Polity: coup <b>Feb 2021</b> · <b>Min Aung Hlaing</b> President (<b>Apr 2026</b>)
   - IR: China (top partner, Rakhine–Yunnan pipeline, arms <b>\$1.3 bn</b>)
-  - Soc: Rohingya <b>2017</b>
   - IS: NE insurgent havens · FMR ended (<b>Feb 2024</b>) · Arakan Army holds Paletwa
 - Fixes (same labels): Polity: engage junta, NUG, ethnic armies · IR: ASEAN process · IS: smart fencing
 
@@ -467,17 +483,20 @@ Tier 1: USA · Japan · Africa · Central Asia · West Asia and energy<br />Tier
 
 - Overview: Comprehensive Global Strategic Partnership · largest partner <b>\$131.84 bn</b> · Mission 500 (<b>\$500 bn by 2030</b>)
 - Significance
-  - IS: <b>LEMOA 2016</b>, <b>COMCASA 2018</b>, <b>BECA 2020</b> · 10-year framework (<b>Oct 2025</b>) · GE F414 · Malabar · Tahawwur Rana extradited
-  - S&T: iCET → <b>TRUST</b> (AI, chips, quantum) · Axiom-4
+  - Hist: Cold War distance (Pakistan in SEATO <b>1954</b>, CENTO <b>1955</b>) → nuclear deal (<b>2005</b>): India a responsible nuclear power
+  - IR: counter to China · Quad, 2+2, I2U2 (→ see blocks) · US backs India's UNSC, NSG, IEA bids
   - Eco: <b>SHANTI Act (Dec 2025)</b> opens nuclear power
+  - S&T: iCET → <b>TRUST</b> (AI, chips, quantum) · Axiom-4 · minerals: MSP → FORGE, Pax Silica (→ see West fosters India)
+  - IS: <b>LEMOA 2016</b>, <b>COMCASA 2018</b>, <b>BECA 2020</b> · 10-year framework (<b>Oct 2025</b>) · GE F414 · Malabar · Tahawwur Rana extradited · ties with both keep a US–Russia "Cold Peace"
 - Issues
-  - Eco: GSP withdrawn (<b>2019</b>) · <b>50% tariffs (Aug 2025)</b>: 25% + 25% Russian-oil penalty → <b>18%</b> framework (<b>Feb 2026</b>), voided by the US Supreme Court (<b>20 Feb 2026</b>); BTA pending
-  - Soc: <b>\$100,000 H-1B fee</b> · <b>1%</b> remittance tax
-  - IR: re-hyphenation: Trump's Sindoor ceasefire claim, hosted Pakistan's army chief (<b>June 2025</b>) · G2 fear · US wants an ally, India wants autonomy
+  - Soc: <b>\$100,000 H-1B fee</b> · <b>1%</b> remittance tax · US strikes killed 3 Indian sailors (<b>June 2026</b>)
+  - Polity: USCIRF criticism of the CAA: India calls it interference
+  - IR: re-hyphenation: Trump's Sindoor ceasefire claim, hosted Pakistan's army chief (<b>June 2025</b>) · G2 fear · US wants an ally, India wants autonomy · US law counts Russian-oil buys from <b>18 Oct 2026</b>
+  - Eco: GSP withdrawn (<b>2019</b>) · <b>50% tariffs (Aug 2025)</b>: 25% + 25% Russian-oil penalty → <b>18%</b> framework (<b>Feb 2026</b>), voided by the US Supreme Court (<b>20 Feb 2026</b>); BTA pending · India's surplus <b>≈\$41 bn</b> (FY 2024-25), now <b>≈\$20 bn</b>
   - IS: defence deals, US vs Russia: US tech, interoperability, CAATSA risk · Russia legacy, price, S-400 · Russia's share <b>70% → 40%</b> · Indo-Pacific: US platforms (Predator, GE engines) counter China; Russia's role there limited
 - Counterpoint: core holds (defence framework, TRUST, Quad); friction managed, not structural
 - China as an existential threat: trade, tech (DeepSeek), a bigger navy, yuan push · unlike the USSR, woven into the US economy · limits: ageing, few allies
-- Fixes (same labels): Eco: finish the trade agreement · Soc: easier H-1B · IR: partnership with autonomy, UNSC and WTO reform · IS: defence framework, Reciprocal Defence Procurement pact
+- Fixes (same labels): Soc: easier H-1B · Polity: no interference in internal matters · IR: partnership with autonomy, UNSC and WTO reform · Eco: finish the trade agreement · IS: defence framework, Reciprocal Defence Procurement pact
 </toggle>
 
 <toggle heading="h3">
@@ -487,16 +506,18 @@ Tier 1: USA · Japan · Africa · Central Asia · West Asia and energy<br />Tier
 
 - Overview: Special Strategic and Global Partnership · <b>¥10 trillion</b> investment target (<b>Aug 2025</b>)
 - Significance
-  - Eco: <b>CEPA 2011</b> · largest ODA partner (metros, NE) · <b>\$75 bn swap</b> · bullet train · trade <b>\$27.48 bn</b>
-  - IS: ACSA (<b>2020</b>) · JIMEX, Dharma Guardian · Japan lifted its lethal-arms export ban (<b>Apr 2026</b>)
-  - IR: Quad, G4, SCRI (<b>2021</b>) · multipolar Asia with no hegemon · Takaichi in Delhi (<b>July 2026</b>) · FOIP meets IPOI · Security Cooperation Declaration (<b>Aug 2025</b>)
   - Geo: AAGC (<b>2017</b>): joint work in Africa
+  - IR: Quad, G4, SCRI (<b>2021</b>) · multipolar Asia with no hegemon · Takaichi in Delhi (<b>July 2026</b>) · FOIP meets IPOI · Security Cooperation Declaration (<b>Aug 2025</b>)
+  - Eco: <b>CEPA 2011</b> · largest ODA partner (metros, NE) · <b>\$75 bn swap</b> · bullet train · trade <b>\$27.48 bn</b>
+  - S&T: LUPEX moon mission · AI initiative · DiGi Framework
+  - IS: ACSA (<b>2020</b>) · JIMEX, Dharma Guardian · Japan lifted its lethal-arms export ban (<b>Apr 2026</b>)
 - Issues (below potential)
-  - Eco: exports <b>\$6 bn</b> vs imports <b>\$21 bn</b> · Indian land and labour rules · Japan's quality norms, SPS barriers on pharma, farm goods · language slows SSW workers · project delays: bullet train's first 50 km due <b>Aug 2027</b>, five years late
-  - S&T: India rejected the Osaka Track (data)
   - Geo: AAGC stalled, no joint financing
   - IR: India cautious on Taiwan, SCS; split on Russia sanctions
-- Fixes (same labels): Eco: review CEPA, rules of origin, mutual standards · S&T: biotech, ICT, robotics · Geo: joint financing for AAGC · IR: trilaterals with Australia, Philippines
+  - Eco: exports <b>\$6 bn</b> vs imports <b>\$21 bn</b> · Indian land and labour rules · Japan's quality norms, SPS barriers on pharma, farm goods · language slows SSW workers · project delays: bullet train's first 50 km due <b>Aug 2027</b>, five years late
+  - S&T: India rejected the Osaka Track (data)
+  - IS: US-2 aircraft deal stuck
+- Fixes (same labels): Geo: joint financing for AAGC · IR: trilaterals with Australia, Philippines · Eco: review CEPA, rules of origin, mutual standards · S&T: biotech, ICT, robotics · IS: deepen security cooperation
 </toggle>
 
 <toggle heading="h3">
@@ -506,17 +527,18 @@ Tier 1: USA · Japan · Africa · Central Asia · West Asia and energy<br />Tier
 
 - Overview: trade <b>\$93.69 bn</b> · investment <b>≈\$80 bn</b> · IAFS-IV postponed (Ebola, <b>May 2026</b>); last summit <b>2015</b>
 - Significance
-  - IR: AU's G20 seat (<b>2023</b>) · Global South voice · ECOWAS observer (<b>2004</b>)
   - Soc: ITEC (<b>1964</b>) · <b>25,000+</b> students · Pan-African e-Network (<b>2009</b>) → e-VidyaBharti · Africans <b>21.2%</b> of medical tourists (<b>2023</b>) · generics vs HIV, TB
-  - S&T: UPI in Namibia (<b>July 2025</b>), Mauritius UPI, RuPay · MOSIP IDs (Ethiopia's Fayda) · 2Africa cable · Accra ICT centre · no lock-in, no debt trap
+  - IR: AU's G20 seat (<b>2023</b>) · Global South voice · ECOWAS observer (<b>2004</b>)
   - Eco: generics · ISA · 150 locomotives for Guinea
+  - S&T: UPI in Namibia (<b>July 2025</b>), Mauritius UPI, RuPay · MOSIP IDs (Ethiopia's Fayda) · 2Africa cable · Accra ICT centre · no lock-in, no debt trap
   - IS: AIKEYME (<b>Apr 2025</b>)
 - Issues
-  - IR: China (trade <b>\$348 bn</b>, zero tariffs, debt) · no clear strategy, irregular summits · Indo-Pacific, Quad, EU focus diverts attention
   - Soc: racism incidents
-  - IS: instability (DRC, Sahel coups)
   - Gov: slow delivery
-- Fixes (same labels): IR: regular summits, a Secretary for Africa · Soc: university and media exchanges · IS: defence attachés, maritime work · Gov: MEA–NSCS mechanism · Eco: Africa Growth Fund
+  - IR: China (trade <b>\$348 bn</b>, zero tariffs, debt) · no clear strategy, irregular summits · Indo-Pacific, Quad, EU focus diverts attention
+  - Eco: China's money and visits outweigh India's
+  - IS: instability (DRC, Sahel coups)
+- Fixes (same labels): Soc: university and media exchanges · Gov: MEA–NSCS mechanism · IR: regular summits, a Secretary for Africa · Eco: Africa Growth Fund · IS: defence attachés, maritime work
 </toggle>
 
 <toggle heading="h3">
@@ -527,15 +549,17 @@ Tier 1: USA · Japan · Africa · Central Asia · West Asia and energy<br />Tier
 - Overview: India's trade <b>≈\$2 bn</b> vs China's <b>≈\$106 bn</b>
 - Significance
   - Hist: Connect Central Asia (<b>2012</b>) · PM in all 5 (<b>2015</b>) · SCO (<b>2017</b>) · summit (virtual, <b>2022</b>) · Uzbekistan: Comprehensive Strategic Partnership, uranium deal (<b>Aug 2026</b>)
-  - Eco: Kazakh uranium (<b>≈40%</b> of world) · Turkmen gas (TAPI) · rare earths
   - Geo: <b>Ashgabat Agreement 2018</b>: Central Asia–Persian Gulf corridor; Iran, Oman, Pakistan also in · INSTC, Chabahar
+  - Eco: Kazakh uranium (<b>≈40%</b> of world) · Turkmen gas (TAPI) · rare earths
+  - S&T: e-network for tele-education, medicine · DPI help (<b>2025</b>)
   - IS: Afghanistan, Golden Crescent · KAZIND, KHANJAR, DUSTLIK
 - Issues
   - Geo: no direct land link · Hormuz closed · Chabahar waiver lapsed
+  - Gov: slow project delivery
   - IR: crowded field: Russia (CSTO), China (good-neighbourliness treaty with all five, <b>2025</b>), US C5+1 (<b>Nov 2025</b>), Kazakhstan in Abraham Accords, EU summit (<b>2025</b>)
-  - IS: India left Ayni airbase
   - Eco: trade <b>≈\$2 bn</b>, a fraction of China's
-- Fixes (same labels): Geo: INSTC, Chabahar · IR: in-person summit <b>2027</b>, a 30-year roadmap · IS: work with Russia to balance China · Eco: India–EAEU FTA, faster projects
+  - IS: India left Ayni airbase
+- Fixes (same labels): Geo: INSTC, Chabahar · Gov: durable projects at optimal cost · IR: in-person summit <b>2027</b>, a 30-year roadmap · Eco: India–EAEU FTA, faster projects · IS: work with Russia to balance China
 - Also: Armenia–Azerbaijan peace (TRIPP) · Mongolia refinery on a <b>\$1.7 bn</b> credit line
 
 ```mermaid
@@ -551,15 +575,19 @@ flowchart LR
 
 - Overview: from energy and diaspora to tech and strategic ties · Look West (<b>2014</b>) · de-hyphenation
 - Significance
-  - Eco: Gulf <b>≈60%</b> of India's crude (Iraq <b>22%</b>, Saudi <b>18%</b>) · Qatar LNG (<b>41%</b> of gas) to <b>2048</b> · ADNOC–HPCL 10-year LNG (<b>2026</b>) · ADNOC crude in India's reserve · Ratnagiri refinery (Aramco, ADNOC) · Saudi PIF in ReNew green hydrogen
-  - Soc: <b>≈9 mn</b> Indians in the GCC send <b>≈40%</b> of <b>\$135 bn</b> remittances
   - Geo: Hormuz: over <b>80%</b> of India's gas, up to <b>60%</b> of oil · IMEC, INSTC
+  - Soc: <b>≈9 mn</b> Indians in the GCC send <b>≈40%</b> of <b>\$135 bn</b> remittances
+  - Eco: Gulf <b>≈60%</b> of India's crude (Iraq <b>22%</b>, Saudi <b>18%</b>) · Qatar LNG (<b>41%</b> of gas) to <b>2048</b> · ADNOC–HPCL 10-year LNG (<b>2026</b>) · ADNOC crude in India's reserve · Ratnagiri refinery (Aramco, ADNOC)
+  - Env: Saudi PIF in ReNew green hydrogen
+  - IS: UAE, Saudi strategic partnerships · Duqm access (Oman)
 - 2026 shock: US–Israeli strikes on Iran (<b>28 Feb 2026</b>) · Hormuz largely closed · <b>11.6 lakh</b> Indians came home
 - Issues
+  - Geo: Hormuz largely closed (<b>2026</b>)
+  - Soc: <b>11.6 lakh</b> Indians came home (<b>2026</b>) · Kafala
   - IR: Iran vs Saudi vs Israel · China's investments
-  - IS: ISIS, radicalisation
   - Eco: only <b>≈15.8%</b> of India's trade · dependence on one region
-- Fixes (same labels, the "kingpin" answer): IR: balance with all · IS: intelligence pacts, Operation Sankalp · Eco: diversify suppliers (Russia back on top in <b>2026</b>, US crude), INSTC and IMEC routes, bigger reserves (IEA), GCC FTA, India–Oman CEPA, green hydrogen
+  - IS: ISIS, radicalisation
+- Fixes (same labels, the "kingpin" answer): Geo: IMEC, INSTC routes · Soc: diaspora engagement · IR: balance with all · Eco: diversify suppliers (Russia back on top in <b>2026</b>, US crude), bigger reserves (IEA), GCC FTA, India–Oman CEPA, green hydrogen · IS: intelligence pacts, Operation Sankalp
 </toggle>
 
 <b>Tier 2</b> (asked once, or a big current topic)
@@ -571,15 +599,19 @@ flowchart LR
 
 - Overview: Special Strategic Partnership (<b>Feb 2026</b>), Knesset address · recognised <b>1950</b>, embassies <b>1992</b>
 - Significance
-  - IS: Phalcon, <b>Barak-8</b>, Spike, drones · intelligence
-  - Eco: drip irrigation, desalination · trade <b>\$10.77 bn</b> · investment treaty (<b>Sept 2025</b>), first FTA round (<b>Feb 2026</b>) · up to <b>50,000</b> Indian workers
+  - Soc: <b>≈85,000</b> Indian-origin Jews in Israel
   - IR: I2U2, IMEC
+  - Eco: drip irrigation, desalination · trade <b>\$10.77 bn</b> · investment treaty (<b>Sept 2025</b>), first FTA round (<b>Feb 2026</b>) · up to <b>50,000</b> Indian workers
+  - S&T: S&T committee (<b>1993</b>) · I4F R&D fund · cyber
+  - IS: Phalcon, <b>Barak-8</b>, Spike, drones · intelligence
 - Can't be rolled back: depth (co-production) · diversity (agri, cyber, labour) · institutions · de-hyphenation from Palestine
 - Issues
-  - IR: Palestine (two states) · Iran · Arab ties
-  - IS: China's stake
+  - Soc: Indian workers in a war zone
   - Polity: Gaza criticism at home; Knesset speech silent on Palestinian deaths
-- Fixes (same labels): IR: use the Abraham Accords, help secure a ceasefire · IS: Make in India co-production · S&T: chips, space
+  - IR: Palestine (two states) · Iran · Arab ties
+  - Eco: China is Israel's biggest Asian partner
+  - IS: China's stake
+- Fixes (same labels): Soc: worker-safety pact, evacuation plans · Polity: back the two-state solution openly · IR: use the Abraham Accords, help secure a ceasefire · Eco: FTA talks (from <b>Feb 2026</b>) · S&T: chips, space · IS: Make in India co-production
 </toggle>
 
 <toggle heading="h3">
@@ -590,13 +622,17 @@ flowchart LR
 - Overview: a connectivity partnership despite sanctions
 - Significance
   - Geo: <b>10-year Chabahar deal (May 2024)</b> · Chabahar–Zahedan rail · <b>INSTC 7,200 km</b> · Ashgabat link
+  - Soc: civilisational, Persian links
+  - IR: Iran in SCO and BRICS
   - Eco: Iran gave <b>≈12%</b> of India's oil until <b>2019</b>
+  - IS: shared worry over the Pak-Afghan region
 - Issues
+  - Geo: Chabahar–Zahedan rail, INSTC delayed
+  - Polity: Iran's inflation, internal crises
+  - IR: balancing the US and Iran
   - Eco: US sanctions · waiver revoked (<b>Sept 2025</b>), lapsed <b>Apr 2026</b> · after <b>2018</b>, costlier Saudi, UAE crude replaced Iran's
   - IS: <b>JCPOA 2015</b> → Midnight Hammer (<b>June 2025</b>) → UN snapback (<b>Sept 2025</b>) → war from <b>Feb 2026</b> · Iran-backed groups (Hezbollah, Houthis)
-  - IR: balancing the US and Iran
-  - Geo: Chabahar–Zahedan rail, INSTC delayed
-- Fixes (same labels): Eco: keep Chabahar alive, diversify oil · IS: back IAEA checks, counter-terror cooperation · IR: BRICS and SCO · Geo: strengthen INSTC
+- Fixes (same labels): Geo: strengthen INSTC · Polity: work with any regime, long-term pacts · IR: BRICS and SCO · Eco: keep Chabahar alive, diversify oil · IS: back IAEA checks, counter-terror cooperation
 
 ```mermaid
 flowchart LR
@@ -612,14 +648,18 @@ flowchart LR
 
 - Overview: <b>Indo-Soviet Treaty 1971</b> · partnership <b>2000</b>, upgraded <b>2010</b> · 23rd summit (<b>Dec 2025</b>)
 - Significance
-  - IS: S-400 (used in Sindoor) · BrahMos · AK-203 · RELOS · INS Vikramaditya
-  - Eco: trade <b>\$68.7 bn</b> · discounted crude, top supplier again (<b>2026</b>) · Kudankulam
   - Geo: INSTC, Chennai–Vladivostok
+  - IR: backs India at UNSC, NSG · BRICS, SCO
+  - Eco: trade <b>\$68.7 bn</b> · discounted crude, top supplier again (<b>2026</b>) · Kudankulam
+  - S&T: Aryabhata to Gaganyaan training · GLONASS
+  - IS: S-400 (used in Sindoor) · BrahMos · AK-203 · RELOS · INS Vikramaditya
 - Issues
+  - Geo: INSTC stalled
+  - Soc: Indians recruited into Russia's army
   - IR: Russia–China "no limits" · Russia–Pakistan exercises (Druzhba) · Ukraine: "not neutral, on the side of peace"
   - Eco: deficit over <b>\$50 bn</b> · US oil penalty
-  - Geo: INSTC stalled
-- Fixes (same labels): IR: UN, BRICS, SCO; balance the US and Russia · Eco: India–EAEU FTA, rupee–rouble trade · Geo: Arctic, Northern Sea Route
+  - IS: S-400 deliveries delayed by war
+- Fixes (same labels): Geo: Arctic, Northern Sea Route · Soc: end recruitment, bring them home · IR: UN, BRICS, SCO; balance the US and Russia · Eco: India–EAEU FTA, rupee–rouble trade · IS: Make in India spares (<b>Dec 2025</b>)
 </toggle>
 
 <toggle heading="h3">
@@ -627,12 +667,20 @@ flowchart LR
 
 <i>Ramakien and the Javanese Ramayana</i>
 
-- Ties: ASEAN India's 4th largest partner, <b>11%</b> of trade · MIEC · Angkor Wat restoration · BrahMos buyers: Philippines <b>2022</b>, Vietnam, Indonesia <b>2026</b>
+- Significance
+  - Geo: IMT Highway, Kaladan, MIEC
+  - Soc: Angkor Wat restoration
+  - Eco: ASEAN India's 4th largest partner, <b>11%</b> of trade · UPI via Project Nexus
+  - S&T: ASEAN-India S&T fund
+  - IS: BrahMos buyers: Philippines <b>2022</b>, Vietnam, Indonesia <b>2026</b> · Garuda Shakti
 - Diaspora role: business (Tata) · culture · philanthropy (Tata Trusts, rural Thailand) · politics (Tharman, S. Jayakumar) · Malaysia hosts the 3rd largest Indian diaspora · <b>≈9%</b> of Singapore Indian-origin · a bridge for Act East
 - Issues
+  - Geo: IMT Highway, Kaladan slow
   - Soc: low-wage migrants · expulsions (Myanmar, <b>1960s</b>)
   - Polity: Bumiputera rules (Malaysia)
-- Fixes (same labels): Soc: OCI, Pravasi Bharatiya Divas · Polity: cultural centres, diaspora diplomacy
+  - IR: SCS disputes, China's pull
+  - Eco: deficit <b>≈\$44 bn</b> (→ see ASEAN)
+- Fixes (same labels): Geo: finish IMT Highway · Soc: OCI, Pravasi Bharatiya Divas · Polity: cultural centres, diaspora diplomacy · IR: maritime partnership · Eco: revise AITIGA
 </toggle>
 
 <toggle heading="h3">
@@ -642,16 +690,18 @@ flowchart LR
 
 - Overview: largest goods partner <b>\$136.5 bn</b> · FTA concluded (<b>27 Jan 2026</b>), signing due <b>Dec 2026</b>
 - Significance
-  - Eco: FDI <b>\$117.4 bn</b> · FTA: cars <b>110% → 10%</b>, zero duty on textiles, leather, dairy kept out
-  - IS: Security and Defence Partnership (<b>Jan 2026</b>) · IFC-IOR with EUNAVFOR · Airbus C-295
-  - S&T: TTC (<b>2022</b>)
+  - Soc: migration pact (CAMM) · easier Schengen visas
   - IR: both cutting dependence on China · Germany: <b>\$50 bn</b> trade, defence roadmap
+  - Eco: FDI <b>\$117.4 bn</b> · FTA: cars <b>110% → 10%</b>, zero duty on textiles, leather, dairy kept out
+  - S&T: TTC (<b>2022</b>)
+  - IS: Security and Defence Partnership (<b>Jan 2026</b>) · IFC-IOR with EUNAVFOR · Airbus C-295
 - Issues
-  - Env: CBAM (paying phase <b>Jan 2026</b>)
-  - Eco: GSP suspended · India only <b>2.2%</b> of EU trade
-  - IR: Ukraine
+  - Polity: EU raises religious freedom, minorities
   - Gov: ratification by Council, Parliament; CETA, Mercosur stalled there
-- Fixes (same labels): Env: Clean Energy Partnership · Eco: ratify the FTA, investment and GI deals · IR: Connectivity Partnership (<b>2021</b>)
+  - IR: Ukraine
+  - Eco: GSP suspended · India only <b>2.2%</b> of EU trade
+  - Env: CBAM (paying phase <b>Jan 2026</b>)
+- Fixes (same labels): Polity: dialogue, not lectures · Gov: push signature and ratification · IR: Connectivity Partnership (<b>2021</b>) · Eco: ratify the FTA, investment and GI deals · Env: Clean Energy Partnership
 </toggle>
 
 <toggle heading="h3">
@@ -661,12 +711,19 @@ flowchart LR
 
 - String of Pearls: Gwadar · Hambantota · Chittagong · Kyaukphyu · Djibouti → encirclement, debt traps, Yuan Wang "research" ships
 - Mauritius: <b>≈70%</b> Indian origin · <b>≈25%</b> of India's FDI · gateway to Africa
-- Chokepoints: Hormuz <b>20%</b> of oil and LNG · Bab el-Mandeb <b>12%</b> of trade · Malacca <b>≈40%</b> · UNCLOS
+- Significance
+  - Geo: chokepoints: Hormuz <b>20%</b> of oil and LNG · Bab el-Mandeb <b>12%</b> of trade · Malacca <b>≈40%</b> · UNCLOS
+  - Soc: port cities grow into global cities
+  - IR: Duqm access (Oman) eases Gulf ties
+  - Eco: ports join value chains, open rupee trade
+  - IS: Agalega, Sittwe: patrols, maritime awareness
 - Issues
-  - IS: encirclement, Chinese "research" ships (Xiang Yang Hong 03, Malé, <b>2024</b>) · Chinese subs in Sri Lanka (<b>2014</b>)
+  - Geo: blockades (Hormuz <b>2026</b>)
+  - Polity: Hambantota debt trap, loss of sovereignty
   - IR: neighbours caught between India and China
   - Eco: India's thin money for ports
-- Fixes (same labels): IS: Necklace of Diamonds (Duqm, Chabahar, Sittwe, <b>Agalega 2024</b>, Changi, Sabang), Sittwe run by IPGL (<b>2024</b>), IFC-IOR, navy, Act East · IR: SAGAR <b>2015</b> → <b>MAHASAGAR 2025</b> · Eco: faster, grant-heavy projects
+  - IS: encirclement, Chinese "research" ships (Xiang Yang Hong 03, Malé, <b>2024</b>) · Chinese subs in Sri Lanka (<b>2014</b>)
+- Fixes (same labels): Geo: IMEC, stronger navy · Polity: transparent deals · IR: SAGAR <b>2015</b> → <b>MAHASAGAR 2025</b> · Eco: faster, grant-heavy projects · IS: Necklace of Diamonds (Duqm, Chabahar, Sittwe, <b>Agalega 2024</b>, Changi, Sabang), Sittwe run by IPGL (<b>2024</b>), IFC-IOR, navy, Act East
 
 ```mermaid
 flowchart TB
@@ -697,10 +754,10 @@ flowchart TB
 - Overview: Comprehensive Strategic Partnership (<b>2020</b>) · <b>ECTA (Dec 2022)</b>, CECA pending · trade <b>\$21 bn</b>
 - Cooperation: 2+2 (<b>2021</b>) · AUSINDEX, Malabar · critical minerals MoU (<b>2022</b>) · SCRI · nuclear pact (<b>2014</b>) · 2nd largest migrant group
 - Issues
+  - Soc: racism
   - Eco: coal <b>74%</b> of its exports
   - Env: no uranium trade yet
   - IS: Khalistani vandalism
-  - Soc: racism
 - Fixes (same labels): Eco: CECA, minerals and clean energy · IS: Indian Ocean security with Indonesia, Japan
 - Also: New Zealand FTA (<b>Apr 2026</b>)
 </toggle>
