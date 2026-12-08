@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42e1111b206d81829543dd6651e0c3e3 as of 2026-12-08T07:36:46.449Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42e1111b206d81829543dd6651e0c3e3 as of 2026-12-08T07:59:34.035Z:
 <page url="https://app.notion.com/p/42e1111b206d81829543dd6651e0c3e3" icon="📌">
 <page-discussions discussion-count="2" url="pageDiscussions://42e1111b-206d-8182-9543-dd6651e0c3e3">
 <example-discussions>
@@ -268,8 +268,8 @@ Tier 1: SCO · SAARC · BIMSTEC · Quad<br />Tier 2: AUKUS · I2U2 · NATO · AS
 - Mandate: Shanghai <b>2001</b> (Shanghai Five <b>1996</b>) · 10 members: India and Pakistan <b>2017</b>, Iran <b>2023</b>, Belarus <b>2024</b> · RATS, Tashkent · <b>≈42%</b> of world population
 - Record: aims widened to economy, energy, cyber, AI · India skipped Astana (<b>2024</b>) · Tianjin (<b>2025</b>): first condemnation of Pahalgam, SCO Development Bank · Bishkek (<b>2026</b>): English adopted at India's push
 - India: Central Asia and energy · RATS · balance to the Quad · SECURE (<b>2018</b>), HEALTH (<b>2019</b>) agendas · hosted RATS meet (<b>2022</b>) · Business Conclave (<b>2023</b>) · Kashi cultural capital (<b>2022–23</b>)
-- "Virus of conflict": Politicisation: China dominates, all but India endorse BRI · India–Pakistan, India–China · India refused the Qingdao text without Pahalgam (<b>June 2025</b>) · Efficiency: consensus only · Contemporary relevance: no common Taliban line, anti-West tilt (Iran, Belarus)
-- Reforms (same labels): Politicisation: "condemn terror without bias", strategic autonomy · Efficiency: INSTC, Chabahar · Contemporary relevance: AI, climate, de-radicalising youth
+- "Virus of conflict": Politicisation: China dominates, all but India endorse BRI · India–Pakistan, India–China · India refused the Qingdao text without Pahalgam (<b>June 2025</b>) · Enforcement: no binding action, RATS lists differ · Funding: no common fund; Development Bank only agreed (<b>2025</b>) · Efficiency: consensus only · Contemporary relevance: no common Taliban line, anti-West tilt (Iran, Belarus)
+- Reforms (same labels): Politicisation: "condemn terror without bias", strategic autonomy · Enforcement: joint terror list, binding RATS follow-up · Funding: set up the SCO Development Bank · Efficiency: INSTC, Chabahar · Contemporary relevance: AI, climate, de-radicalising youth
 </toggle>
 
 <toggle heading="h3">
@@ -281,7 +281,7 @@ Tier 1: SCO · SAARC · BIMSTEC · Quad<br />Tier 2: AUKUS · I2U2 · NATO · AS
 - Record: <b>SAFTA 2006</b> · intra-trade <b>below 5%</b> · Pakistan blocked Motor Vehicles and Railways pacts (<b>2014</b>) · Islamabad 2016 summit cancelled after Uri · SAARC visas for Pakistanis cancelled after Pahalgam (<b>Apr 2025</b>)
 - India: South Asia Satellite (<b>2017</b>) · COVID fund (<b>2020</b>) · currency swap framework (<b>2024–27</b>) · South Asian University
 - Issues: Politicisation: India–Pakistan, terror · Pakistan meddles in J&K, Afghanistan, Bangladesh · Enforcement: one veto blocks all · Representation: "Big Brother" fear · Efficiency: SAFTA weak, non-tariff barriers, poor transport links · Contemporary relevance: China pull, China–Pakistan–Bangladesh trilateral (<b>June 2025</b>)
-- Reforms (same labels): Politicisation: sub-regional BBIN, BIMSTEC · Efficiency: tech-based trade · Representation: people-to-people
+- Reforms (same labels): Politicisation: sub-regional BBIN, BIMSTEC · Enforcement: SAARC-minus-one for trade, transit pacts · Representation: people-to-people · Efficiency: tech-based trade · Contemporary relevance: revive SAARC to answer China's pull
 </toggle>
 
 <toggle heading="h3">
@@ -292,8 +292,8 @@ Tier 1: SCO · SAARC · BIMSTEC · Quad<br />Tier 2: AUKUS · I2U2 · NATO · AS
 - Mandate: <b>1997</b> · 7 members (5 South Asian + Myanmar, Thailand) · <b>22%</b> of world population · Charter in force <b>20 May 2024</b>
 - Record: only <b>6 summits in 28 years</b> · Bangkok (<b>Apr 2025</b>): Vision 2030, India's 21-point plan · FTA talks since <b>2004</b>
 - India: Act East bridge · counters China in the Bay of Bengal · leads the security sector · Kaladan, IMT Highway, BBIN MVA · MAHASAGAR · trade only <b>\$44.3 bn</b>
-- Issues: Funding: thin secretariat · Efficiency: irregular summits · Politicisation: Myanmar, Rohingya, Bangladesh strain
-- Reforms (same labels): Funding: more secretariat staff, money · Efficiency: finish FTA, Master Plan, MVA
+- Issues: Politicisation: Myanmar, Rohingya, Bangladesh strain · Representation: smaller members wary of India's weight · Funding: thin secretariat · Efficiency: irregular summits · Contemporary relevance: trade only <b>\$44.3 bn</b>; members buy from outsiders
+- Reforms (same labels): Politicisation: keep bilateral rows off the table · Representation: people-to-people, cultural exchange · Funding: more secretariat staff, money · Efficiency: finish FTA, Master Plan, MVA · Contemporary relevance: energy grid; joint action on terror, drugs, cyber
 - vs SAARC: same purpose, <b>5</b> shared members · SAARC broad (poverty, culture), BIMSTEC practical sectors, Bay of Bengal, no Pakistan → complements, doesn't replace (Afghanistan, Maldives, Pakistan left out)
 </toggle>
 
@@ -305,8 +305,8 @@ Tier 1: SCO · SAARC · BIMSTEC · Quad<br />Tier 2: AUKUS · I2U2 · NATO · AS
 - Mandate: India, Australia, Japan, US · <b>2004</b> tsunami group → <b>2007</b> → revived <b>2017</b> → leaders' summits from <b>2021</b> · no treaty or secretariat
 - Record: IPMDA (<b>2022</b>) · Semiconductor Supply Chain Network (<b>2024</b>) · Critical Minerals Initiative (<b>July 2025</b>) · Cancer Moonshot · Malabar · Manila summit (<b>17 Nov 2026</b>): first in 2+ years · Business Leaders' Forum (<b>2027</b>)
 - Trade bloc? No: supply chains, minerals, clean energy added · no FTA · security core (MDA, Malabar) remains
-- Issues: Politicisation: "Asian NATO" (China), India's land border vs US maritime focus · Enforcement: vaccine pledge short · India's <b>2025</b> summit never held (tariffs) · Efficiency: neither pact nor trade group, overlaps ASEAN, IORA · Contemporary relevance: US shifting focus to the Squad (US, Japan, Australia, Philippines)
-- Reforms (same labels): Politicisation: shared public goods, not naming China · Representation: Quad Plus (Vietnam, New Zealand, South Korea) · Efficiency: support ASEAN centrality
+- Issues: Politicisation: "Asian NATO" (China), India's land border vs US maritime focus · Enforcement: vaccine pledge short · India's <b>2025</b> summit never held (tariffs) · Representation: only 4 members; ASEAN, Pacific left out · Efficiency: neither pact nor trade group, overlaps ASEAN, IORA · Contemporary relevance: US shifting focus to the Squad (US, Japan, Australia, Philippines)
+- Reforms (same labels): Politicisation: shared public goods, not naming China · Enforcement: track delivery on pledges · Representation: Quad Plus (Vietnam, New Zealand, South Korea) · Efficiency: support ASEAN centrality · Contemporary relevance: supply chains, trade beyond China
 </toggle>
 
 <b>Tier 2</b> (asked once, or a big current topic)
@@ -321,8 +321,8 @@ Tier 1: SCO · SAARC · BIMSTEC · Quad<br />Tier 2: AUKUS · I2U2 · NATO · AS
 - Impact: firmer US commitment · UK back in Asia
 - For India: plus: undersea deterrence vs China, room for India–France ties · minus: nuclear subs crowd the eastern Indian Ocean
 - Supersede the Quad? No: military pact vs broad partnership, they reinforce each other
-- Issues: Politicisation: France's lost sub deal · Contemporary relevance: ASEAN's proliferation fears · Funding: slow US shipyards
-- Fixes (same labels): Contemporary relevance: ASEAN transit rules for nuclear subs · Funding: Australia spends more, transparent budgets
+- Issues: Politicisation: France's lost sub deal · Funding: slow US shipyards · Efficiency: export controls slow tech transfer · Contemporary relevance: ASEAN's proliferation fears · Transparency: unclear purpose
+- Fixes (same labels): Politicisation: reassure neighbours, mend ties with France · Funding: Australia spends more, transparent budgets · Efficiency: streamline export controls · Contemporary relevance: ASEAN transit rules for nuclear subs · Transparency: a clear public strategy
 </toggle>
 
 <toggle heading="h3">
@@ -343,7 +343,8 @@ Tier 1: SCO · SAARC · BIMSTEC · Quad<br />Tier 2: AUKUS · I2U2 · NATO · AS
 
 - Mandate: <b>Washington 1949</b> · <b>32</b> members: Finland <b>2023</b>, Sweden <b>2024</b> · open door (Art 10)
 - Record: The Hague (<b>2025</b>): <b>5% of GDP by 2035</b> · Ankara (<b>July 2026</b>): <b>€70 bn</b> for Ukraine
-- Issues: Politicisation: Trump doubts · Efficiency: consensus harder · Contemporary relevance: eastward expansion pushes Russia to China
+- Issues: Politicisation: Trump doubts · Representation: hopefuls like Ukraine left exposed outside · Funding: most members long missed the <b>2%</b> target · Efficiency: consensus harder · Contemporary relevance: eastward expansion pushes Russia to China
+- Reforms (same labels): Politicisation: burden-sharing keeps the US in · Representation: partnership track for Ukraine · Funding: meet <b>5%</b> by 2035 · Efficiency: smaller core groups for quick action · Contemporary relevance: work with Indo-Pacific partners on China
 - Works for India? For: frees US bandwidth for the Indo-Pacific, defence orders for HAL, BEL · Rafale, anti-terror intel (France, US) · EU–US TTC · Against: S-400 objections, pressure on Russia ties · sanctions pressure (Iran oil) · <b>5%</b> race polarises blocs, weakens UN → India keeps strategic autonomy
 </toggle>
 
@@ -356,8 +357,8 @@ Tier 1: SCO · SAARC · BIMSTEC · Quad<br />Tier 2: AUKUS · I2U2 · NATO · AS
 - Record: AITIGA (<b>2009</b>), review stuck since <b>2023</b> · trade <b>\$128.37 bn</b>, deficit <b>≈\$44 bn</b> · Manila (<b>Nov 2026</b>): Maritime Cooperation Plan, free e-visas
 - Look East context: Cold War end, <b>1991</b> BoP crisis, liberalisation
 - Act East adds: IMT Highway, Kaladan · BrahMos to the Philippines (<b>2022</b>) · ADMM-Plus, AIME, EAS, ARF · rules-based maritime order · culture (Ramayana, Nalanda)
-- Issues: Politicisation: India out of RCEP (<b>2019</b>), Myanmar split · Efficiency: deficit, slow projects · Contemporary relevance: Quad, AUKUS squeeze centrality, SCS disputes
-- Reforms (same labels): Politicisation: maritime partnership · Efficiency: revise AITIGA, finish IMT Highway
+- Issues: Politicisation: India out of RCEP (<b>2019</b>), Myanmar split · Enforcement: loose AITIGA rules of origin · Representation: India deals state by state, not via ASEAN · Efficiency: deficit, slow projects · Contemporary relevance: Quad, AUKUS squeeze centrality, SCS disputes
+- Reforms (same labels): Politicisation: maritime partnership · Enforcement: tighter rules of origin in the AITIGA review · Representation: work through ASEAN-led platforms · Efficiency: revise AITIGA, finish IMT Highway · Contemporary relevance: 10-Point Plan, ASEAN centrality
 </toggle>
 
 <toggle heading="h3">
@@ -368,8 +369,8 @@ Tier 1: SCO · SAARC · BIMSTEC · Quad<br />Tier 2: AUKUS · I2U2 · NATO · AS
 - Mandate: multipolarity · expanded: Egypt, Ethiopia, Iran, UAE (<b>2024</b>), Indonesia (<b>Jan 2025</b>) · <b>≈49.5%</b> of population, <b>40%</b> of GDP · no charter
 - Record: <b>NDB 2015</b>, CRA <b>\$100 bn</b> · BRICS Pay · condemned Pahalgam · New Delhi (<b>Sept 2026</b>, India chair): declaration against unilateral tariffs and CBAM
 - India: Modi–Xi at Kazan (<b>2024</b>) · local-currency trade, no anti-dollar agenda · strategic autonomy
-- Issues: Politicisation: India–China, Iran–Saudi, anti-West tilt · Representation: BRICS+ <b>≈19%</b> of IBRD votes vs G7 <b>≈40%</b> · Efficiency: intra-trade <b>2.2%</b> · Contemporary relevance: expansion dilutes focus
-- Reforms (same labels): Politicisation: unity, not anti-West · Efficiency: BRICS visa, research links · Contemporary relevance: space consortium
+- Issues: Politicisation: India–China, Iran–Saudi, anti-West tilt · Representation: BRICS+ <b>≈19%</b> of IBRD votes vs G7 <b>≈40%</b> · Efficiency: intra-trade <b>2.2%</b> · Contemporary relevance: expansion dilutes focus · Transparency: no charter or secretariat
+- Reforms (same labels): Politicisation: unity, not anti-West · Representation: push IMF, World Bank vote reform together · Efficiency: BRICS visa, research links · Contemporary relevance: space consortium · Transparency: a permanent secretariat
 - IBSA (<b>Brasilia 2003</b>): democracies only · IBSA Fund (<b>2004</b>) · IBSAMAR
 </toggle>
 
@@ -380,8 +381,8 @@ Tier 1: SCO · SAARC · BIMSTEC · Quad<br />Tier 2: AUKUS · I2U2 · NATO · AS
 
 - Mandate: <b>1999</b> · 19 + EU + <b>African Union (2023)</b> · <b>≈85%</b> of world GDP · troika · Finance and Sherpa tracks · non-binding
 - Record: <b>2008</b> crisis · COVID <b>\$11 trn</b> · New Delhi <b>2023</b>: AU seat, Global Biofuels Alliance, IMEC, DPI · Johannesburg <b>2025</b>, first in Africa · Miami <b>Dec 2026</b>
-- Issues: Politicisation: Ukraine, US–China, US boycott (<b>2025</b>) · Enforcement: non-binding · Efficiency: slow on climate, inequality · Transparency: closed doors
-- Reforms (same labels): Enforcement: deliver promises · Efficiency: continuity across presidencies · Representation: voice for non-members
+- Issues: Politicisation: Ukraine, US–China, US boycott (<b>2025</b>) · Enforcement: non-binding · Efficiency: slow on climate, inequality · Contemporary relevance: rising protectionism, trade tensions · Transparency: closed doors
+- Reforms (same labels): Politicisation: act together, avoid internal fights · Enforcement: deliver promises · Representation: voice for non-members · Efficiency: continuity across presidencies · Contemporary relevance: standing talks on trade tensions · Transparency: publish summit follow-up reports
 - IMEC (<b>Sept 2023</b>): India–Europe trade faster · consultative, unlike BRI · slowed by Gaza and the Hormuz closure
 
 ```mermaid
@@ -580,7 +581,7 @@ flowchart LR
   - Eco: Gulf <b>≈60%</b> of India's crude (Iraq <b>22%</b>, Saudi <b>18%</b>) · Qatar LNG (<b>41%</b> of gas) to <b>2048</b> · ADNOC–HPCL 10-year LNG (<b>2026</b>) · ADNOC crude in India's reserve · Ratnagiri refinery (Aramco, ADNOC)
   - Env: Saudi PIF in ReNew green hydrogen
   - IS: UAE, Saudi strategic partnerships · Duqm access (Oman)
-- 2026 shock: US–Israeli strikes on Iran (<b>28 Feb 2026</b>) · Hormuz largely closed · <b>11.6 lakh</b> Indians came home
+- 2026 shock: US–Israeli strikes on Iran (<b>28 Feb 2026</b>)
 - Issues
   - Geo: Hormuz largely closed (<b>2026</b>)
   - Soc: <b>11.6 lakh</b> Indians came home (<b>2026</b>) · Kafala
@@ -655,7 +656,7 @@ flowchart LR
   - IS: S-400 (used in Sindoor) · BrahMos · AK-203 · RELOS · INS Vikramaditya
 - Issues
   - Geo: INSTC stalled
-  - Soc: Indians recruited into Russia's army
+  - Soc: <b>325</b> Indians recruited into Russia's army, <b>122</b> still serving (MEA, <b>Dec 2026</b>)
   - IR: Russia–China "no limits" · Russia–Pakistan exercises (Druzhba) · Ukraine: "not neutral, on the side of peace"
   - Eco: deficit over <b>\$50 bn</b> · US oil penalty
   - IS: S-400 deliveries delayed by war
@@ -1005,7 +1006,7 @@ Tier 1: United Nations · UNSC · UN counter-terrorism · WTO · UNESCO<br />Tie
 - Mandate: Charter <b>1945</b> · <b>193</b> members · 6 organs (UNGA, UNSC, ECOSOC, ICJ, Secretariat, Trusteeship, dormant)
 - Record: <b>UDHR 1948</b> · 70+ peace missions · SDGs <b>2030</b> · decolonisation
 - Issues: Politicisation: veto gridlock (Gaza, Ukraine, Sudan) · Enforcement: law "à la carte": force against the Charter by Russia (<b>2022</b>), US–Israel on Iran (<b>2026</b>) · Funding: arrears <b>≈\$1.5 bn</b>, US exits · Efficiency: overlapping agencies, red tape · Contemporary relevance: Charter still names "enemy states", change needs all P5 (<b>Art 108</b>), ICC exits (Burkina Faso, Mali, Niger), no space rulebook
-- Reforms (same labels): Funding: dues in full · Efficiency: UN80 (<b>2026</b> budget <b>\$3.45 bn</b>, <b>15%</b> lower) · Contemporary relevance: amend the Charter, COPUOS rules for private firms
+- Reforms (same labels): Politicisation: UNGA–UNSC coordination, reformed UNSC · Enforcement: honour the Charter, use the ICJ · Funding: dues in full · Efficiency: UN80 (<b>2026</b> budget <b>\$3.45 bn</b>, <b>15%</b> lower) · Contemporary relevance: amend the Charter, COPUOS rules for private firms
 - India: founder · Hansa Mehta's "all human beings" · share <b>1.016%</b> vs US <b>22%</b>, paid on time · asks: permanent seat, CCIT
 - East–West deadlock: US vs Russia–China blocks reform and the next Secretary-General (Guterres ends <b>31 Dec 2026</b>) · <b>9</b> straw polls, P5 vetoes, no winner (<b>Nov 2026</b>)
 </toggle>
@@ -1016,9 +1017,9 @@ Tier 1: United Nations · UNSC · UN counter-terrorism · WTO · UNESCO<br />Tie
 <i>Frozen in 1945</i>
 
 - Mandate: binding decisions · 15 = P5 with veto + 10 elected · only body to authorise force (Ch VI, VII) · 1267 sanctions · tribunals (ICTY <b>1993</b>, ICTR <b>1994</b>)
-- Issues: Politicisation: veto politics, China's holds · Representation: no permanent seat for Africa or Latin America · Efficiency: late on Syria, Tigray
+- Issues: Politicisation: veto politics, China's holds · Enforcement: patchy sanctions compliance (North Korea) · Representation: no permanent seat for Africa or Latin America · Efficiency: late on Syria, Tigray · Transparency: opaque terror listing
 - Reform blocs: G4 (<b>15 → 25–26</b> seats, veto deferred) · Coffee Club (no new permanent seats; Pakistan, Italy) · L.69 (<b>42</b> states, India runs its secretariat) · Ezulwini (<b>2005</b>): 2 African permanent seats · IGN: <b>18 years</b>, no text
-- Reforms (same labels): Politicisation: veto restraint, UNGA debates every veto (<b>2022</b>) · Representation: G4 model · Efficiency: text-based IGN
+- Reforms (same labels): Politicisation: veto restraint, UNGA debates every veto (<b>2022</b>) · Enforcement: monitoring panels, capacity support · Representation: G4 model · Efficiency: text-based IGN · Transparency: due process in listing
 - India: <b>8 terms</b> (latest <b>2021–22</b>) · <b>2028–29</b> bid "SHANTI", vote <b>June 2027</b> vs Tajikistan · backers: US, France, UK, Russia
 - Impediments: China · Coffee Club · outside the NPT, Pokhran-II (<b>1998</b>) · Kashmir, Art 370 criticism · <b>1.016%</b> budget share · thin diplomatic capacity → path: peacekeeping, win Africa, Global South voice, talks with each P5, speak for small islands, Raisina Dialogue
 </toggle>
@@ -1030,8 +1031,8 @@ Tier 1: United Nations · UNSC · UN counter-terrorism · WTO · UNESCO<br />Tie
 
 - Bodies: CTC (<b>Res 1373, 2001</b>), its CTED: country visits, law checks · 1267 Committee (<b>1999</b>), Ombudsperson (<b>2009</b>) · UNOCT (<b>2017</b>) · <b>Res 1540</b> (WMD)
 - Record: Masood Azhar listed (<b>2019</b>) · TRF named by the Monitoring Team (<b>July 2025</b>) · 9th strategy review (<b>July 2026</b>)
-- Issues: Politicisation: China's technical holds · Enforcement: weak national capacity · Contemporary relevance: CCIT stuck, online radicalisation, drones · built for al-Qaeda, ISIL; misses lone wolves · 9th review vote <b>140–3</b>, consensus broken (<b>2026</b>) · Transparency: opaque listing
-- Reforms (same labels): Politicisation: objective listing (FATF-style), no anonymous holds · Enforcement: capacity aid · Contemporary relevance: CCIT
+- Issues: Politicisation: China's technical holds · Enforcement: weak national capacity · Funding: UNOCT runs on voluntary donor money · Contemporary relevance: CCIT stuck, online radicalisation, drones · built for al-Qaeda, ISIL; misses lone wolves · 9th review vote <b>140–3</b>, consensus broken (<b>2026</b>) · Transparency: opaque listing
+- Reforms (same labels): Politicisation: objective listing (FATF-style), no anonymous holds · Enforcement: capacity aid · Funding: a core budget for UNOCT · Contemporary relevance: CCIT · Transparency: codified listing, stronger Ombudsperson
 - India: chaired the CTC (<b>2022</b>) · Delhi Declaration on new tech · No Money for Terror (<b>2022</b>)
 </toggle>
 
@@ -1042,7 +1043,7 @@ Tier 1: United Nations · UNSC · UN counter-terrorism · WTO · UNESCO<br />Tie
 
 - Mandate: Marrakesh, <b>1 Jan 1995</b> · MFN, national treatment · GATT, GATS, TRIPS · consensus · binding: panel → Appellate Body → comply or retaliate · MPIA (India out)
 - Record: tariffs <b>20% → under 5%</b> · <b>600+</b> disputes · TFA (<b>2017</b>) · Fisheries Agreement (<b>Sept 2025</b>) · ITA (<b>1996</b>): India in ITA-1, out of ITA-2; phone duties lost to EU, Japan, Taiwan
-- Issues: Politicisation: Art XXI security exception stretched · Enforcement: "appeal into the void" (MPIA stopgap) · Representation: green rooms, self-declared S&DT · Efficiency: Doha (<b>2001</b>) stuck · MC14 (<b>Yaoundé 2026</b>) no declaration
+- Issues: Politicisation: Art XXI security exception stretched · Enforcement: "appeal into the void" (MPIA stopgap) · Representation: green rooms, self-declared S&DT · Efficiency: Doha (<b>2001</b>) stuck · MC14 (<b>Yaoundé 2026</b>) no declaration · Contemporary relevance: no rules for digital trade, carbon taxes; e-commerce moratorium lapsed
 - Reforms (same labels): Politicisation: Art XXI prior notice · Enforcement: restore the Appellate Body · Representation: S&DT by data · Efficiency: double majority, plurilaterals · Contemporary relevance: rules on digital trade, green subsidies
 - India: permanent fix for public stockholding (peace clause): amber box capped at <b>10%</b> of output, India's rice support crosses it · asks: Mode 4 visas, TRIPS flexibility · against CBAM · blocked the investment pact at MC14 · joined fisheries (<b>July 2026</b>) · out of the e-commerce pact (MC14)
 </toggle>
@@ -1053,9 +1054,9 @@ Tier 1: United Nations · UNSC · UN counter-terrorism · WTO · UNESCO<br />Tie
 <i>"Too little cash, too much politics"</i>
 
 - Mandate: Paris <b>1945</b> · education (SDG 4), heritage (<b>1972</b>, <b>2003</b>), science, media
-- Issues: Politicisation: "anti-Israel bias" (Palestine <b>2011</b>) · US exits <b>1984, 2018</b>, rejoined <b>2023</b>, leaving <b>Dec 2026</b> · China fills the gap · Funding: US froze <b>≈22%</b> · Enforcement: Bamiyan (<b>2001</b>) · Contemporary relevance: politics crowds out education
+- Issues: Politicisation: "anti-Israel bias" (Palestine <b>2011</b>) · US exits <b>1984, 2018</b>, rejoined <b>2023</b>, leaving <b>Dec 2026</b> · China fills the gap · Enforcement: Bamiyan (<b>2001</b>) · Representation: Eurocentric heritage list · Funding: US froze <b>≈22%</b> · Contemporary relevance: politics crowds out education
 - MacBride Commission (<b>1980</b>, "Many Voices, One World"), chair Seán MacBride: NWICO, a fairer news flow for the South vs 4 Western agencies · IPDC (<b>1980</b>) funds Southern media · India backed it as NAM leader: NAM news pool (Delhi <b>1976</b>), hosted the Commission's session (<b>1979</b>) · US, UK quit · NWICO dropped (<b>1989</b>)
-- Reforms (same labels): Politicisation: depoliticise culture · Representation: balanced heritage list · Funding: broader funding
+- Reforms (same labels): Politicisation: depoliticise culture · Enforcement: emergency heritage fund, early warning · Representation: balanced heritage list · Funding: broader funding · Contemporary relevance: refocus on education, SDG 4
 - India: <b>45</b> sites (Maratha forts <b>2025</b>) · hosted the Heritage Committee (<b>2024</b>) · Executive Board <b>2025–29</b>
 </toggle>
 
@@ -1069,7 +1070,7 @@ Tier 1: United Nations · UNSC · UN counter-terrorism · WTO · UNESCO<br />Tie
 - Mandate: Geneva <b>1948</b> · World Health Assembly · norms, emergencies (PHEIC)
 - Record: COVID PHEIC (<b>30 Jan 2020</b>) · COVAX, <b>2 bn+</b> doses · Pandemic Agreement (<b>May 2025</b>) · IHR "pandemic emergency" (<b>Sept 2025</b>) · India polio-free (<b>2014</b>)
 - Issues: Politicisation: soft on China · Enforcement: no inspections · Representation: Africa <b>≈2%</b> of doses · Funding: <b>≈80%</b> earmarked · US exit (<b>22 Jan 2026</b>), budget cut <b>22%</b> to <b>\$4.2 bn</b> (2026–27) · Efficiency: pandemic called late (<b>11 Mar 2020</b>) · Contemporary relevance: fragmented: COVAX vs Operation Warp Speed
-- Reforms (same labels): Politicisation: firewalled science · Enforcement: binding early notice, IAEA-style inspections · Funding: assessed dues, contingency fund
+- Reforms (same labels): Politicisation: firewalled science · Enforcement: binding early notice, IAEA-style inspections · Representation: empower regional offices, Global South · Funding: assessed dues, contingency fund · Efficiency: One-WHO, Incident Management System · Contemporary relevance: Pandemic Agreement; PABS annex due WHA <b>2027</b>
 - India: Jamnagar traditional-medicine centre · GAVI board · Vaccine Maitri
 </toggle>
 
@@ -1081,8 +1082,8 @@ Tier 1: United Nations · UNSC · UN counter-terrorism · WTO · UNESCO<br />Tie
 - Mandate: <b>1948</b> · Assembly, Council of 40 · safe, secure, clean shipping
 - Environment: <b>MARPOL</b> · Ballast Water (<b>2004</b>) · anti-fouling (<b>2001</b>) · Hong Kong recycling convention · first sector-wide efficiency rules · London Convention (<b>1972</b>) on dumping · underwater-noise guidelines
 - Safety: <b>SOLAS 1974</b> · <b>ISPS Code</b> · Djibouti Code (<b>2009</b>) · STCW · SUA treaties (<b>1988</b>)
-- Issues: Politicisation: industry sway, Net-Zero Framework stalled · Representation: tonnage-based say
-- Reforms (same labels): Politicisation: adopt the Net-Zero Framework, curb industry sway
+- Issues: Politicisation: industry sway, Net-Zero Framework deferred again (<b>4 Dec 2026</b>), talks into 2027 · Enforcement: weak flag-state checks · Representation: tonnage-based say · Efficiency: rules take years to enter force · Contemporary relevance: small secretariat, narrow toolkit
+- Reforms (same labels): Politicisation: curb industry sway, publish states' positions · Enforcement: port-state checks on flags of convenience · Representation: technical help for small states · Efficiency: faster entry into force · Contemporary relevance: adopt the Net-Zero Framework, fund a just transition
 - India: member <b>1959</b> · Council re-elected (<b>2026–27</b>) · Alang yards · IFC-IOR · CBDR-RC line on shipping emissions
 </toggle>
 
@@ -1094,8 +1095,8 @@ Tier 1: United Nations · UNSC · UN counter-terrorism · WTO · UNESCO<br />Tie
 - Mandate: principal organ (<b>1945</b>) · <b>54</b> members, 3-year terms · functions: coordination · dialogue · norms · SDG review (HLPF) · development finance
 - Functional commissions: CSW (gender) · CPD (population) · CSTD (science, tech) · CSocD (social) · CND (<b>1946</b>, drugs) · Statistical · CCPCJ (<b>1992</b>, crime)
 - Regional commissions: ECA · ESCAP (Bangkok) · ECE · ECLAC · ESCWA
-- Issues: Enforcement: non-binding, voluntary reviews · Efficiency: overlaps · Funding: donor-dependent
-- Reforms (same labels): Enforcement: tie to national plans · Funding: performance-based
+- Issues: Enforcement: non-binding, voluntary reviews · Representation: developing states under-represented in agenda setting · Funding: donor-dependent · Efficiency: overlaps · Contemporary relevance: North–South tech divide, little field impact
+- Reforms (same labels): Enforcement: tie to national plans · Representation: more South–South cooperation · Funding: performance-based · Efficiency: merge overlapping commissions · Contemporary relevance: digital, climate finance, AI governance
 - India: member <b>2026–28</b> (181 of 187 votes) · CND <b>2024–27</b> · Statistical Commission (<b>2023</b>)
 </toggle>
 
@@ -1107,8 +1108,8 @@ Tier 1: United Nations · UNSC · UN counter-terrorism · WTO · UNESCO<br />Tie
 - NDB: BRICS <b>2015</b>, Shanghai · <b>10</b> members (<b>2026</b>) · equal votes · <b>\$100 bn</b> authorised · <b>120+</b> projects, <b>\$40 bn+</b> · <b>46%</b> local-currency loans · GIFT City office · funds MP, Andhra roads
 - AIIB: China-led <b>2016</b>, Beijing · <b>111</b> members · China <b>26.6%</b> votes, veto · co-finances with the World Bank, ADB
 - India: founder of both · AIIB's 2nd largest shareholder and largest borrower (Bangalore Metro) · fewer conditions, South–South voice
-- Issues: Politicisation: China's veto in AIIB, NDB froze Russian deals (<b>2022</b>) · Funding: NDB small, capital slow
-- Reforms (same labels): Politicisation: dilute China's veto · Funding: more NDB paid-in capital
+- Issues: Politicisation: China's veto in AIIB, NDB froze Russian deals (<b>2022</b>) · Representation: NDB only 10 members · Funding: NDB small, capital slow · Efficiency: small, slow project pipeline · Contemporary relevance: still borrows mostly in dollars
+- Reforms (same labels): Politicisation: dilute China's veto · Representation: admit more Global South members · Funding: more NDB paid-in capital · Efficiency: co-finance with World Bank, ADB · Contemporary relevance: more local-currency loans, now <b>46%</b>
 </toggle>
 
 <toggle heading="h3">
